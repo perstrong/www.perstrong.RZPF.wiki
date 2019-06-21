@@ -1,0 +1,1 @@
+![perstrong.RZPF/*.exe](https://perstronG.COM/RZPF.Perstrong)
